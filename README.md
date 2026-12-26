@@ -15,3 +15,9 @@ I build native iOS apps for money: transfers, payments and the screens around th
 <p align="center">
   <img src="assets/t-shape.svg" alt="Deep: iOS in fintech. Around it: Go, PostgreSQL, Telegram bots" width="720">
 </p>
+
+<p align="center">
+  <a href="https://t.me/KomronNazarov"><img src="assets/icons/telegram.svg" alt="Telegram @KomronNazarov" height="36"></a>
+  <a href="https://instagram.com/komronnazarov_"><img src="assets/icons/instagram.svg" alt="Instagram @komronnazarov_" height="36"></a>
+  <a href="https://linkedin.com/in/komron-nazarov-0aa193361"><img src="assets/icons/linkedin.svg" alt="LinkedIn" height="36"></a>
+</p>
