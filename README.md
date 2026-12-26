@@ -7,7 +7,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/skills.svg" alt="iOS in fintech: Swift, SwiftUI, UIKit, Xcode. Also Go, PostgreSQL, Telegram bots" width="720">
+  <img src="assets/skills.svg" alt="iOS in fintech: Swift, SwiftUI, UIKit, Xcode" width="720">
+</p>
+
+<p align="center">
+  <img src="assets/backend.svg" alt="Backend and automation: Go, PostgreSQL, Docker, Python, Telegram bots" width="720">
 </p>
 
 <p align="center">

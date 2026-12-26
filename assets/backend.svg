@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="256" viewBox="0 0 760 256" role="img" aria-label="Backend and automation: Go, PostgreSQL, Docker, Python, Telegram bots">
+<rect x="0.5" y="0.5" width="759" height="255" rx="14" fill="#111217" stroke="#2B2C2E"/>
+<g transform="translate(36 38)"><rect width="24" height="24" rx="5" fill="#DFE5EB"/><rect x="5" y="6.5" width="14" height="4" rx="1.5" fill="#111217"/><rect x="5" y="13.5" width="14" height="4" rx="1.5" fill="#111217"/><circle cx="16.5" cy="8.5" r="1" fill="#DFE5EB"/><circle cx="16.5" cy="15.5" r="1" fill="#DFE5EB"/></g>
+<text x="72" y="58" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#DFE5EB">Backend &amp; automation</text>
+<text x="36" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#8C9196">APIs, databases and bots behind the apps.</text>
+<rect x="36.5" y="120.5" width="51" height="31" rx="15.5" fill="#18191C" stroke="#2B2C2E"/>
+<text x="62.0" y="141" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#DFE5EB">Go</text>
+<rect x="98.5" y="120.5" width="115" height="31" rx="15.5" fill="#18191C" stroke="#2B2C2E"/>
+<text x="156.0" y="141" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#DFE5EB">PostgreSQL</text>
+<rect x="224.5" y="120.5" width="82" height="31" rx="15.5" fill="#18191C" stroke="#2B2C2E"/>
+<text x="265.5" y="141" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#DFE5EB">Docker</text>
+<rect x="317.5" y="120.5" width="81" height="31" rx="15.5" fill="#18191C" stroke="#2B2C2E"/>
+<text x="358.0" y="141" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#DFE5EB">Python</text>
+<circle cx="39" cy="185" r="3" fill="#DFE5EB"/>
+<text x="52" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#DFE5EB">REST APIs in Go · pgx</text>
+<circle cx="39" cy="219" r="3" fill="#DFE5EB"/>
+<text x="52" y="224" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#DFE5EB">SQL migrations</text>
+<circle cx="395.0" cy="185" r="3" fill="#DFE5EB"/>
+<text x="408.0" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#DFE5EB">Telegram bots · Aiogram 3</text>
+<circle cx="395.0" cy="219" r="3" fill="#DFE5EB"/>
+<text x="408.0" y="224" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#DFE5EB">Docker Compose</text>
+</svg>
