@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Komron Nazarov, iOS developer in fintech">
+  <rect width="1280" height="320" fill="#111217"/>
+  <g transform="translate(96 72) scale(0.22680) translate(-97.3 -103.6)">
+<path d="M727.31 751.12 A354.85 354.85 0 1 1 753.11 724.40" fill="none" stroke="#DFE5EB" stroke-width="21.50" stroke-linecap="butt"/>
+<polygon points="227.00,290.00 296.00,290.00 296.00,431.60 227.00,370.20" fill="#DFE5EB"/>
+<polygon points="227.00,390.10 519.00,653.50 519.00,724.00 503.20,724.00 296.00,520.20 296.00,675.00 227.00,675.00" fill="#DFE5EB"/>
+<polygon points="466.10,302.00 554.10,302.00 368.30,466.00 458.00,551.40 458.00,418.00 507.00,418.00 754.00,665.00 754.00,751.50 520.00,517.50 520.00,632.60 307.40,441.40" fill="#DFE5EB"/>
+<polygon points="690.00,380.00 754.00,380.00 754.00,645.00 690.00,581.00" fill="#DFE5EB"/>
+  </g>
+  <rect x="320" y="92" width="4" height="136" fill="#EF233C"/>
+  <text x="356" y="150" fill="#DFE5EB" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">Komron Nazarov</text>
+  <text x="356" y="198" fill="#DFE5EB" fill-opacity="0.72" font-family="-apple-system, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26">iOS Developer · Fintech · Swift, SwiftUI, UIKit</text>
+  <text x="356" y="236" fill="#EF233C" font-family="-apple-system, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" letter-spacing="3">DUSHANBE · IN IT SINCE 2023</text>
+</svg>
