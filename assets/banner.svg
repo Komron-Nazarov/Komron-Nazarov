@@ -7,8 +7,7 @@
 <polygon points="466.10,302.00 554.10,302.00 368.30,466.00 458.00,551.40 458.00,418.00 507.00,418.00 754.00,665.00 754.00,751.50 520.00,517.50 520.00,632.60 307.40,441.40" fill="#DFE5EB"/>
 <polygon points="690.00,380.00 754.00,380.00 754.00,645.00 690.00,581.00" fill="#DFE5EB"/>
   </g>
-  <rect x="320" y="92" width="4" height="136" fill="#EF233C"/>
-  <text x="356" y="150" fill="#DFE5EB" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">Komron Nazarov</text>
-  <text x="356" y="198" fill="#DFE5EB" fill-opacity="0.72" font-family="-apple-system, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26">iOS Developer · Fintech · Swift, SwiftUI, UIKit</text>
-  <text x="356" y="236" fill="#EF233C" font-family="-apple-system, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" letter-spacing="3">DUSHANBE · IN IT SINCE 2023</text>
+  <rect x="320" y="104" width="4" height="112" fill="#EF233C"/>
+  <text x="356" y="162" fill="#DFE5EB" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">Komron Nazarov</text>
+  <text x="356" y="206" fill="#DFE5EB" fill-opacity="0.72" font-family="-apple-system, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26">iOS Developer · Fintech</text>
 </svg>

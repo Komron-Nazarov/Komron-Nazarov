@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="314" viewBox="0 0 760 314" role="img" aria-label="whoami: Komron Nazarov, iOS Developer, Fintech, Dushanbe">
+<rect x="0.5" y="0.5" width="759" height="313" rx="14" fill="#111217" stroke="#2B2C2E"/>
+<line x1="0" y1="40" x2="760" y2="40" stroke="#2B2C2E"/>
+<circle cx="24" cy="20" r="6" fill="#EF233C"/><circle cx="44" cy="20" r="6" fill="#3A3B3D"/><circle cx="64" cy="20" r="6" fill="#3A3B3D"/>
+<text x="380.0" y="25" text-anchor="middle" fill="#8C9196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13">komron@kn: ~</text>
+<text x="28" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#EF233C">$</tspan><tspan fill="#DFE5EB"> whoami</tspan></text>
+<text x="28" y="96" fill="#DFE5EB" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">komron-nazarov</text>
+<text x="28" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#EF233C">$</tspan><tspan fill="#DFE5EB"> cat about.txt</tspan></text>
+<text x="28" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#8C9196">role     </tspan><tspan fill="#DFE5EB" xml:space="preserve">  iOS Developer · Fintech</tspan></text>
+<text x="28" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#8C9196">based    </tspan><tspan fill="#DFE5EB" xml:space="preserve">  Dushanbe, Tajikistan</tspan></text>
+<text x="28" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#8C9196">in IT    </tspan><tspan fill="#DFE5EB" xml:space="preserve">  since 2023</tspan></text>
+<text x="28" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#8C9196">focus    </tspan><tspan fill="#DFE5EB" xml:space="preserve">  money flows that hold up when the network drops</tspan></text>
+<text x="28" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#8C9196">learning </tspan><tspan fill="#DFE5EB" xml:space="preserve">  Swift Concurrency, system design</tspan></text>
+<text x="28" y="304" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#EF233C">$</tspan><tspan fill="#DFE5EB"> _</tspan></text>
+</svg>
