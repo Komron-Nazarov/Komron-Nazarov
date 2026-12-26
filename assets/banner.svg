@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Komron Nazarov, iOS developer in fintech">
-  <rect width="1280" height="320" fill="#111217"/>
+  <rect x="1" y="1" width="1278" height="318" rx="24" fill="#111217" stroke="#2B2C2E" stroke-width="2"/>
   <g transform="translate(96 72) scale(0.22680) translate(-97.3 -103.6)">
 <path d="M727.31 751.12 A354.85 354.85 0 1 1 753.11 724.40" fill="none" stroke="#DFE5EB" stroke-width="21.50" stroke-linecap="butt"/>
 <polygon points="227.00,290.00 296.00,290.00 296.00,431.60 227.00,370.20" fill="#DFE5EB"/>
